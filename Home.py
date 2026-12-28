@@ -7,9 +7,6 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-# ------------------------------------------------------------
-# 🎨 PREMIUM UI CSS (Glassmorphism + Animation)
-# ------------------------------------------------------------
 st.markdown("""
 <style>
 /* Hide Streamlit default page title */
@@ -67,9 +64,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-# ------------------------------------------------------------
-# 🌿 CUSTOM SIDEBAR
-# ------------------------------------------------------------
+
 st.sidebar.markdown("""
 <h2 style='color:#1B5E20; font-weight:800; margin-top:-20px;'>
 🌿 AirGuard™ Dashboard
@@ -96,9 +91,7 @@ st.markdown("""
 </div>
 """, unsafe_allow_html=True)
 
-# ------------------------------------------------------------
-# 🌟 MAIN TITLE
-# ------------------------------------------------------------
+
 st.markdown("""
 <h1 style='text-align:center; font-weight:900; color:#1B5E20;'>
 AirGuard™ Premium Pollution Monitoring Dashboard
@@ -114,9 +107,7 @@ Welcome to <b>AirGuard™</b> — an AI-powered, eco-friendly pollution analysis
 st.write(" ")
 st.write("---")
 
-# ------------------------------------------------------------
-# 🌟 FEATURE CARDS
-# ------------------------------------------------------------
+
 st.markdown("""
 <style>
 .feature-card {
@@ -170,15 +161,11 @@ with col4:
     </div>
     """, unsafe_allow_html=True)
 
-# ------------------------------------------------------------
-# FOOTER
-# ------------------------------------------------------------
+
 st.markdown("""
 <hr style='border:1px solid #A5D6A7; margin-top:40px;'>
 
 <div style='text-align:center; padding:10px; font-size:18px; color:#1B5E20;'>
-<b>AirGuard™</b> — Empowering Cleaner Cities with AI 🌍  
-<br>
-<span style='font-size:14px; color:#444;'>Team NexGen Yodhas — Medha Manthan Hackathon 1.0</span>
+<b>AirGuard™</b> — Empowering Cleaner Cities with AI 🌍
 </div>
 """, unsafe_allow_html=True)
